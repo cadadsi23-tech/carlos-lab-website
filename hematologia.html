@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hematología | Carlos Lab Integral</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .service-detail-page { padding-top: 120px; }
+        .detail-hero { background: var(--primary-dark); color: white; padding: 60px 0; border-radius: 0 0 50px 50px; text-align: center; }
+        .detail-content { padding: 80px 0; }
+        .detail-section { margin-bottom: 3rem; }
+        .detail-section h2 { color: var(--primary-dark); margin-bottom: 1.5rem; }
+        .ref-table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; background: white; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow); }
+        .ref-table th, .ref-table td { padding: 1.2rem; text-align: left; border-bottom: 1px solid #eee; }
+        .ref-table th { background: var(--bg-light); color: var(--primary-dark); font-weight: 700; }
+        .back-btn { display: inline-flex; align-items: center; gap: 0.5rem; margin-bottom: 2rem; color: var(--primary); text-decoration: none; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">🔬</span>
+                <a href="index.html" style="text-decoration:none; color:inherit;">Carlos Lab <span>Integral</span></a>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="index.html#servicios">Servicios</a>
+                <a href="index.html#contacto" class="btn-primary">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="service-detail-page">
+        <section class="detail-hero">
+            <div class="container">
+                <span class="service-icon" style="font-size: 4rem;">🩸</span>
+                <h1>Hematología Clínica</h1>
+                <p>Estudio especializado de la sangre y sus componentes</p>
+            </div>
+        </section>
+
+        <section class="detail-content">
+            <div class="container">
+                <a href="index.html#servicios" class="back-btn">← Volver a Servicios</a>
+                
+                <div class="detail-section">
+                    <h2>Importancia de la Especialidad</h2>
+                    <p>La hematología es vital para detectar condiciones que afectan la calidad de vida y la salud general. A través del análisis de las células sanguíneas, podemos identificar desde deficiencias nutricionales simples (anemia) hasta patologías complejas del sistema inmunológico y la médula ósea.</p>
+                </div>
+
+                <div class="detail-section">
+                    <h2>Recomendaciones para la Toma de Muestra</h2>
+                    <ul class="check-list">
+                        <li><strong>Ayuno recomendado:</strong> Se suele sugerir un ayuno de 8 a 10 horas para evitar interferencias por lípidos en el plasma.</li>
+                        <li><strong>Evite el ejercicio:</strong> No realice actividad física extenuante 24 horas antes del examen.</li>
+                        <li><strong>Información médica:</strong> Mencione si toma anticoagulantes (aspirina, warfarina) antes de la punción.</li>
+                        <li><strong>Estrés:</strong> Procure estar en reposo al menos 15 minutos antes de la toma de sangre.</li>
+                    </ul>
+                </div>
+
+                <div class="detail-section">
+                    <h2>Explicación Detallada</h2>
+                    <p>Utilizamos tecnología automatizada de última generación para realizar el Cuadro Hemático completo. Analizamos los glóbulos rojos (transporte de oxígeno), glóbulos blancos (defensas) y plaquetas (coagulación). Además, realizamos frotis de sangre periférica para observar la morfología celular, proporcionando un diagnóstico integral.</p>
+                </div>
+
+                <div class="detail-section">
+                    <h2>Valores Clínicos de Referencia</h2>
+                    <p>Los valores pueden variar según la edad, sexo y altitud.</p>
+                    <table class="ref-table">
+                        <thead>
+                            <tr>
+                                <th>Analito</th>
+                                <th>Rango de Referencia</th>
+                                <th>Unidad</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Hemoglobina (Hombres)</td>
+                                <td>13.5 - 17.5</td>
+                                <td>g/dL</td>
+                            </tr>
+                            <tr>
+                                <td>Hemoglobina (Mujeres)</td>
+                                <td>12.0 - 15.5</td>
+                                <td>g/dL</td>
+                            </tr>
+                            <tr>
+                                <td>Leucocitos Totales</td>
+                                <td>4,500 - 11,000</td>
+                                <td>/mm³</td>
+                            </tr>
+                            <tr>
+                                <td>Plaquetas</td>
+                                <td>150,000 - 450,000</td>
+                                <td>/mm³</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Carlos Lab Integral. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

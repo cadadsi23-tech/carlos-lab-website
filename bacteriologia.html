@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bacteriología | Carlos Lab Integral</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .service-detail-page { padding-top: 120px; }
+        .detail-hero { background: var(--primary-dark); color: white; padding: 60px 0; border-radius: 0 0 50px 50px; text-align: center; }
+        .detail-content { padding: 80px 0; }
+        .detail-section { margin-bottom: 3rem; }
+        .detail-section h2 { color: var(--primary-dark); margin-bottom: 1.5rem; }
+        .ref-table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; background: white; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow); }
+        .ref-table th, .ref-table td { padding: 1.2rem; text-align: left; border-bottom: 1px solid #eee; }
+        .ref-table th { background: var(--bg-light); color: var(--primary-dark); font-weight: 700; }
+        .back-btn { display: inline-flex; align-items: center; gap: 0.5rem; margin-bottom: 2rem; color: var(--primary); text-decoration: none; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">🔬</span>
+                <a href="index.html" style="text-decoration:none; color:inherit;">Carlos Lab <span>Integral</span></a>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="index.html#servicios">Servicios</a>
+                <a href="index.html#contacto" class="btn-primary">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="service-detail-page">
+        <section class="detail-hero">
+            <div class="container">
+                <span class="service-icon" style="font-size: 4rem;">🧫</span>
+                <h1>Bacteriología Clínica</h1>
+                <p>Identificación precisa para un tratamiento efectivo</p>
+            </div>
+        </section>
+
+        <section class="detail-content">
+            <div class="container">
+                <a href="index.html#servicios" class="back-btn">← Volver a Servicios</a>
+                
+                <div class="detail-section">
+                    <h2>Importancia de la Especialidad</h2>
+                    <p>La bacteriología es la piedra angular del diagnóstico de enfermedades infecciosas. Su importancia radica en la capacidad de identificar no solo el tipo de bacteria que causa una dolencia, sino también su perfil de resistencia. Esto permite a los médicos recetar el tratamiento antibiótico específico, evitando el uso de medicamentos de amplio espectro que contribuyen a la resistencia bacteriana global.</p>
+                </div>
+
+                <div class="detail-section">
+                    <h2>Recomendaciones para la Toma de Muestra</h2>
+                    <ul class="check-list">
+                        <li><strong>No estar tomando antibióticos:</strong> Debe haber suspendido cualquier tratamiento antibiótico al menos 3 a 5 días antes de la toma.</li>
+                        <li><strong>Aseo local:</strong> Para urocultivos o frotis cutáneos, realice un aseo riguroso únicamente con agua y jabón neutro.</li>
+                        <li><strong>Recipiente estéril:</strong> Utilice envases proporcionados por el laboratorio o adquiridos en farmacia debidamente sellados.</li>
+                        <li><strong>Ayuno:</strong> Para pruebas en sangre, se recomienda un ayuno de 8 a 10 horas.</li>
+                    </ul>
+                </div>
+
+                <div class="detail-section">
+                    <h2>Explicación Detallada</h2>
+                    <p>En nuestro laboratorio, procesamos muestras biológicas para aislar bacterias patógenas mediante medios de cultivo selectivos y enriquecidos. Realizamos pruebas bioquímicas de identificación y el estudio fundamental: el Antibiograma (sensibilidad a antibióticos). Este proceso garantiza que el tratamiento sea el más adecuado para el paciente, reduciendo tiempos de recuperación y riesgos de complicaciones.</p>
+                </div>
+
+                <div class="detail-section">
+                    <h2>Valores Clínicos de Referencia</h2>
+                    <p>Los resultados en bacteriología suelen interpretarse de forma cualitativa o semicuantitativa.</p>
+                    <table class="ref-table">
+                        <thead>
+                            <tr>
+                                <th>Prueba</th>
+                                <th>Referencia / Normalidad</th>
+                                <th>Observaciones</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Cultivos en general</td>
+                                <td>Negativo / Sin crecimiento</td>
+                                <td>A las 24-48 horas</td>
+                            </tr>
+                            <tr>
+                                <td>Exudados Faríngeos</td>
+                                <td>Flora normal de la cavidad bucal</td>
+                                <td>Ausencia de S. pyogenes</td>
+                            </tr>
+                            <tr>
+                                <td>Urocultivo</td>
+                                <td>Menos de 10,000 UFC/mL</td>
+                                <td>Depende de la sintomatología</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Carlos Lab Integral. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

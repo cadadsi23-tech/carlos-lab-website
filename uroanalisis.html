@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uroanálisis | Carlos Lab Integral</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .service-detail-page { padding-top: 120px; }
+        .detail-hero { background: var(--primary-dark); color: white; padding: 60px 0; border-radius: 0 0 50px 50px; text-align: center; }
+        .detail-content { padding: 80px 0; }
+        .detail-section { margin-bottom: 3rem; }
+        .detail-section h2 { color: var(--primary-dark); margin-bottom: 1.5rem; }
+        .ref-table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; background: white; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow); }
+        .ref-table th, .ref-table td { padding: 1.2rem; text-align: left; border-bottom: 1px solid #eee; }
+        .ref-table th { background: var(--bg-light); color: var(--primary-dark); font-weight: 700; }
+        .back-btn { display: inline-flex; align-items: center; gap: 0.5rem; margin-bottom: 2rem; color: var(--primary); text-decoration: none; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">🔬</span>
+                <a href="index.html" style="text-decoration:none; color:inherit;">Carlos Lab <span>Integral</span></a>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="index.html#servicios">Servicios</a>
+                <a href="index.html#contacto" class="btn-primary">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="service-detail-page">
+        <section class="detail-hero">
+            <div class="container">
+                <span class="service-icon" style="font-size: 4rem;">🧪</span>
+                <h1>Uroanálisis</h1>
+                <p>El espejo del estado metabólico y renal</p>
+            </div>
+        </section>
+
+        <section class="detail-content">
+            <div class="container">
+                <a href="index.html#servicios" class="back-btn">← Volver a Servicios</a>
+                
+                <div class="detail-section">
+                    <h2>Importancia de la Especialidad</h2>
+                    <p>El parcial de orina es una de las herramientas diagnósticas más antiguas y efectivas. Nos permite detectar de manera temprana infecciones urinarias, problemas de filtración renal y anomalías metabólicas como la cetoacidosis diabética.</p>
+                </div>
+
+                <div class="detail-section">
+                    <h2>Recomendaciones para la Toma de Muestra</h2>
+                    <ul class="check-list">
+                        <li><strong>Primera orina:</strong> Se recomienda la primera orina de la mañana por ser la más concentrada.</li>
+                        <li><strong>Chorro medio:</strong> Descarte la primera parte de la micción y recolecte la parte media en el frasco.</li>
+                        <li><strong>Higiene previa:</strong> Realice lavado genital con abundante agua antes de recolectar la muestra.</li>
+                        <li><strong>Tiempo de entrega:</strong> Entregue la muestra en el laboratorio antes de que pase 1 hora de haberla recolectado.</li>
+                    </ul>
+                </div>
+
+                <div class="detail-section">
+                    <h2>Explicación Detallada</h2>
+                    <p>Realizamos un examen de tres fases: Físico (color, aspecto), Químico (usando tiras reactivas para pH, proteínas, nitritos) y Microscópico (sedimento urinario para observar células, cristales y bacterias). Es un análisis rápido pero extremadamente informativo.</p>
+                </div>
+
+                <div class="detail-section">
+                    <h2>Valores Clínicos de Referencia</h2>
+                    <p>Resultados esperados en una muestra de primera orina matutina.</p>
+                    <table class="ref-table">
+                        <thead>
+                            <tr>
+                                <th>Parámetro</th>
+                                <th>Valor Normal</th>
+                                <th>Unidad</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Aspecto</td>
+                                <td>Limpio / Transparente</td>
+                                <td>Visual</td>
+                            </tr>
+                            <tr>
+                                <td>Densidad</td>
+                                <td>1.005 - 1.030</td>
+                                <td>Relativa</td>
+                            </tr>
+                            <tr>
+                                <td>Leucocitos</td>
+                                <td>0 - 5</td>
+                                <td>por campo (cga)</td>
+                            </tr>
+                            <tr>
+                                <td>Glucosa/Proteínas</td>
+                                <td>Negativo</td>
+                                <td>Semicuantitativo</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Carlos Lab Integral. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

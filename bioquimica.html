@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bioquímica Clínica | Carlos Lab Integral</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .service-detail-page { padding-top: 120px; }
+        .detail-hero { background: var(--primary-dark); color: white; padding: 60px 0; border-radius: 0 0 50px 50px; text-align: center; }
+        .detail-content { padding: 80px 0; }
+        .detail-section { margin-bottom: 3rem; }
+        .detail-section h2 { color: var(--primary-dark); margin-bottom: 1.5rem; }
+        .ref-table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; background: white; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow); }
+        .ref-table th, .ref-table td { padding: 1.2rem; text-align: left; border-bottom: 1px solid #eee; }
+        .ref-table th { background: var(--bg-light); color: var(--primary-dark); font-weight: 700; }
+        .back-btn { display: inline-flex; align-items: center; gap: 0.5rem; margin-bottom: 2rem; color: var(--primary); text-decoration: none; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">🔬</span>
+                <a href="index.html" style="text-decoration:none; color:inherit;">Carlos Lab <span>Integral</span></a>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="index.html#servicios">Servicios</a>
+                <a href="index.html#contacto" class="btn-primary">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="service-detail-page">
+        <section class="detail-hero">
+            <div class="container">
+                <span class="service-icon" style="font-size: 4rem;">🧪</span>
+                <h1>Bioquímica Clínica</h1>
+                <p>Monitoreo metabólico y función de órganos vitales</p>
+            </div>
+        </section>
+
+        <section class="detail-content">
+            <div class="container">
+                <a href="index.html#servicios" class="back-btn">← Volver a Servicios</a>
+                
+                <div class="detail-section">
+                    <h2>Importancia de la Especialidad</h2>
+                    <p>La bioquímica clínica permite evaluar el estado metabólico del paciente. Es fundamental para el diagnóstico y seguimiento de enfermedades crónicas como la diabetes, hipertensión y trastornos de los lípidos (colesterol/triglicéridos), así como para comprobar el buen funcionamiento del hígado y los riñones.</p>
+                </div>
+
+                <div class="detail-section">
+                    <h2>Recomendaciones para la Toma de Muestra</h2>
+                    <ul class="check-list">
+                        <li><strong>Ayuno estricto:</strong> Se requiere un ayuno de 10 a 12 horas para perfiles lipídicos, y mínimo 8 horas para glucosa.</li>
+                        <li><strong>Sin alcohol:</strong> No consuma bebidas alcohólicas 24 a 48 horas antes de la prueba.</li>
+                        <li><strong>Cena ligera:</strong> La noche anterior consuma una comida baja en grasas y en horario habitual.</li>
+                        <li><strong>Ayuno hídrico:</strong> Puede beber agua pura sin gas libremente.</li>
+                    </ul>
+                </div>
+
+                <div class="detail-section">
+                    <h2>Explicación Detallada</h2>
+                    <p>Analizamos los componentes químicos presentes en el suero o plasma sanguíneo. Mediante reacciones enzimáticas y colorimétricas controladas, medimos azúcares, grasas, proteínas y electrolitos que reflejan el equilibrio interno de su cuerpo.</p>
+                </div>
+
+                <div class="detail-section">
+                    <h2>Valores Clínicos de Referencia</h2>
+                    <p>Valores típicos para un adulto sano en ayunas.</p>
+                    <table class="ref-table">
+                        <thead>
+                            <tr>
+                                <th>Analito</th>
+                                <th>Rango Deseable</th>
+                                <th>Unidad</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Glucosa Basal</td>
+                                <td>70 - 100</td>
+                                <td>mg/dL</td>
+                            </tr>
+                            <tr>
+                                <td>Colesterol Total</td>
+                                <td>Menos de 200</td>
+                                <td>mg/dL</td>
+                            </tr>
+                            <tr>
+                                <td>Creatinina</td>
+                                <td>0.6 - 1.2</td>
+                                <td>mg/dL</td>
+                            </tr>
+                            <tr>
+                                <td>Triglicéridos</td>
+                                <td>Menos de 150</td>
+                                <td>mg/dL</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Carlos Lab Integral. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

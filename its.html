@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pruebas Rápidas ITS | Carlos Lab Integral</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .service-detail-page { padding-top: 120px; }
+        .detail-hero { background: var(--primary-dark); color: white; padding: 60px 0; border-radius: 0 0 50px 50px; text-align: center; }
+        .detail-content { padding: 80px 0; }
+        .detail-section { margin-bottom: 3rem; }
+        .detail-section h2 { color: var(--primary-dark); margin-bottom: 1.5rem; }
+        .ref-table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; background: white; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow); }
+        .ref-table th, .ref-table td { padding: 1.2rem; text-align: left; border-bottom: 1px solid #eee; }
+        .ref-table th { background: var(--bg-light); color: var(--primary-dark); font-weight: 700; }
+        .back-btn { display: inline-flex; align-items: center; gap: 0.5rem; margin-bottom: 2rem; color: var(--primary); text-decoration: none; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">🔬</span>
+                <a href="index.html" style="text-decoration:none; color:inherit;">Carlos Lab <span>Integral</span></a>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="index.html#servicios">Servicios</a>
+                <a href="index.html#contacto" class="btn-primary">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="service-detail-page">
+        <section class="detail-hero">
+            <div class="container">
+                <span class="service-icon" style="font-size: 4rem;">💉</span>
+                <h1>Pruebas Rápidas ITS</h1>
+                <p>Diagnóstico confidencial y resultados en minutos</p>
+            </div>
+        </section>
+
+        <section class="detail-content">
+            <div class="container">
+                <a href="index.html#servicios" class="back-btn">← Volver a Servicios</a>
+                
+                <div class="detail-section">
+                    <h2>Importancia de la Especialidad</h2>
+                    <p>La detección temprana de Infecciones de Transmisión Sexual (ITS) es fundamental no solo para el tratamiento individual, sino como medida de salud pública. Las pruebas rápidas permiten un screening inicial ágil que ayuda a reducir la ansiedad del paciente y a tomar medidas preventivas inmediatas.</p>
+                </div>
+
+                <div class="detail-section">
+                    <h2>Recomendaciones para la Toma de Muestra</h2>
+                    <ul class="check-list">
+                        <li><strong>Ayuno:</strong> Se recomienda asistir con un ayuno de al menos 4 a 6 horas.</li>
+                        <li><strong>Confidencialidad:</strong> Recuerde que no necesita orden médica previa si lo prefiere, pero el resultado es estrictamente personal.</li>
+                        <li><strong>Documentación:</strong> Presente su documento de identidad original para el registro de los resultados.</li>
+                        <li><strong>Sustancias:</strong> Evite el consumo de alcohol 24 horas antes de la toma de muestra en sangre.</li>
+                    </ul>
+                </div>
+
+                <div class="detail-section">
+                    <h2>Explicación Detallada</h2>
+                    <p>Utilizamos pruebas inmunocromatográficas de alta calidad para detectar anticuerpos o antígenos específicos. Estas pruebas requieren solo una pequeña muestra de sangre o secreción y entregan un resultado cualitativo en menos de 20 minutos, con una alta correlación clínica.</p>
+                </div>
+
+                <div class="detail-section">
+                    <h2>Valores Clínicos de Referencia</h2>
+                    <p>Screening cualitativo rápido.</p>
+                    <table class="ref-table">
+                        <thead>
+                            <tr>
+                                <th>Prueba</th>
+                                <th>Referencia</th>
+                                <th>Acción recomendada</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>VIH 1/2 (Prueba rápida)</td>
+                                <td>No Reactivo</td>
+                                <td>Si es reactivo, se requiere prueba confirmatoria</td>
+                            </tr>
+                            <tr>
+                                <td>Sífilis / VDRL</td>
+                                <td>No Reactivo</td>
+                                <td>Seguimiento médico en caso de sospecha clínica</td>
+                            </tr>
+                            <tr>
+                                <td>Hepatitis B / C</td>
+                                <td>No Reactivo</td>
+                                <td>Validación con antecedentes vacunales</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Carlos Lab Integral. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

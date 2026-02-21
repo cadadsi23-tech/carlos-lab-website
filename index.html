@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carlos Lab Integral | Especialistas en Bacteriología</title>
+    <meta
+      name="description"
+      content="Laboratorio clínico especializado en bacteriología y análisis integrales. Precisión, tecnología y compromiso con su salud en Carlos Lab Integral."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container">
+        <div class="logo">
+          <span class="logo-icon">🔬</span>
+          <span class="logo-text">Carlos Lab <span>Integral</span></span>
+        </div>
+        <nav class="nav-links">
+          <a href="#inicio">Inicio</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#nosotros">Nosotros</a>
+          <a href="#" id="checkResultsBtn" class="nav-alt">Consultar Resultados</a>
+          <a href="#contacto" class="btn-primary">Contacto</a>
+        </nav>
+        <button class="menu-toggle" id="menuToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+          <div class="hero-content">
+            <span class="badge">Excelencia en Bacteriología</span>
+            <h1>Precisión Diagnóstica para su Bienestar</h1>
+            <p>
+              En Carlos Lab Integral combinamos tecnología de vanguardia con un
+              equipo humano altamente calificado para ofrecer resultados
+              confiables en tiempos récord.
+            </p>
+            <div class="hero-btns">
+              <a href="#servicios" class="btn-primary">Ver Servicios</a>
+              <a href="#contacto" class="btn-outline">Agendar Cita</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats">
+        <div class="container">
+          <div class="stats-grid">
+            <div class="stat-item">
+              <span class="stat-number">15+</span>
+              <span class="stat-label">Años de Experiencia</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">500+</span>
+              <span class="stat-label">Tipos de Análisis</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">10k+</span>
+              <span class="stat-label">Pacientes Felices</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Resultados Precisos</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="servicios" class="services">
+        <div class="container">
+          <div class="section-header">
+            <h2>Nuestros Servicios</h2>
+            <p>
+              Especialidades diseñadas para cubrir todas sus necesidades de
+              diagnóstico clínico.
+            </p>
+          </div>
+          <div class="services-grid">
+            <div class="service-card" 
+                 data-detail="Estudio de las bacterias y su impacto en la salud. Incluye cultivos para identificar el microorganismo causante de una infección y antibiogramas para determinar el tratamiento más efectivo contra ella."
+                 data-title="Bacteriología"
+                 data-url="bacteriologia.html">
+              <div class="service-icon">🧫</div>
+              <h3>Bacteriología</h3>
+              <p>
+                Cultivos, antibiogramas e identificación bacteriana con la más
+                alta precisión tecnológica. <strong>Útil para:</strong> Infecciones recurrentes y resistencia a antibióticos.
+              </p>
+            </div>
+            <div class="service-card" 
+                 data-detail="Se encarga del estudio de la sangre y sus componentes (glóbulos rojos, blancos y plaquetas). Permite detectar anemias, leucemias, trastornos de coagulación e infecciones sistémicas."
+                 data-title="Hematología"
+                 data-url="hematologia.html">
+              <div class="service-icon">🩸</div>
+              <h3>Hematología</h3>
+              <p>
+                Análisis completo de sangre para detección de anemias,
+                infecciones y noticias sobre su salud celular. <strong>Útil para:</strong> Fatiga crónica y chequeos generales.
+              </p>
+            </div>
+            <div class="service-card" 
+                 data-detail="Análisis de los componentes químicos presentes en los líquidos corporales. Es crucial para evaluar el funcionamiento de órganos vitales como el hígado y los riñones, además de controlar niveles de glucosa y lípidos."
+                 data-title="Bioquímica Clínica"
+                 data-url="bioquimica.html">
+              <div class="service-icon">🧪</div>
+              <h3>Bioquímica Clínica</h3>
+              <p>
+                Medición de niveles de glucosa, lípidos y enzimas. <strong>Útil para:</strong> Control de diabetes, colesterol y función renal.
+              </p>
+            </div>
+            <div class="service-card" 
+                 data-detail="Ciencia que estudia el sistema inmunitario y sus respuestas de defensa. Se utiliza para detectar anticuerpos contra virus, identificar procesos alérgicos y diagnosticar enfermedades autoinmunes."
+                 data-title="Inmunología"
+                 data-url="inmunologia.html">
+              <div class="service-icon">🧬</div>
+              <h3>Inmunología</h3>
+              <p>
+                Detección de anticuerpos y respuesta inmune. <strong>Útil para:</strong> Diagnóstico de alergias y enfermedades autoinmunes.
+              </p>
+            </div>
+            <div class="service-card" 
+                 data-detail="Estudio de los hongos y las micosis. Incluye la identificación de levaduras y hongos filamentosos en piel, uñas y mucosas, esencial para tratar infecciones fúngicas de forma dirigida."
+                 data-title="Micología"
+                 data-url="micologia.html">
+              <div class="service-icon">🍄</div>
+              <h3>Micología</h3>
+              <p>
+                Diagnóstico de infecciones por hongos en piel, uñas y otros tejidos. <strong>Útil para:</strong> Dermatomicosis y micosis sistémicas.
+              </p>
+            </div>
+            <div class="service-card" 
+                 data-detail="Análisis físico, químico y microscópico de la orina. Es una herramienta fundamental para detectar enfermedades renales, infecciones urinarias y trastornos metabólicos como la diabetes."
+                 data-title="Uroanálisis"
+                 data-url="uroanalisis.html">
+              <div class="service-icon">🧪</div>
+              <h3>Uroanálisis</h3>
+              <p>
+                Estudio completo de la orina para evaluar la función renal y detectar infecciones. <strong>Útil para:</strong> Cistitis, cálculos y salud metabólica.
+              </p>
+            </div>
+            <div class="service-card" 
+                 data-detail="Examen de heces para la detección de parásitos intestinales, quistes y huevos. Fundamental para el diagnóstico de infecciones gastrointestinales y el seguimiento de tratamientos antiparasitarios."
+                 data-title="Coproparasitológico"
+                 data-url="coproparasitologico.html">
+<div class="service-icon"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="9" y="3" width="6" height="3" rx="1" fill="#FF4D4D"/><path d="M9 6V17C9 18.6569 10.3431 20 12 20C13.6569 20 15 18.6569 15 17V6H9Z" fill="#E0F7F7" stroke="#2C7A7A" stroke-width="1.5"/><line x1="11" y1="9" x2="13" y2="9" stroke="#2C7A7A" stroke-width="0.8"/><line x1="11" y1="12" x2="13" y2="12" stroke="#2C7A7A" stroke-width="0.8"/></svg></div>
+              <h3>Coproparasitológico</h3>
+              <p>
+                Detección de parásitos y evaluación de la salud digestiva. <strong>Útil para:</strong> Infecciones intestinales y cuadros gástricos.
+              </p>
+            </div>
+            <div class="service-card" 
+                 data-detail="Detección ágil y confidencial de Infecciones de Transmisión Sexual (ITS). Incluye marcadores para VIH, sífilis, hepatitis y otros diagnósticos preventivos con resultados rápidos."
+                 data-title="Pruebas rápidas ITS"
+                 data-url="its.html">
+              <div class="service-icon">💉</div>
+              <h3>Pruebas rápidas ITS</h3>
+              <p>
+                Diagnóstico rápido y confiable para infecciones de transmisión sexual. <strong>Útil para:</strong> Prevención y chequeos de salud sexual.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="proceso" class="process">
+        <div class="container">
+          <div class="section-header">
+            <h2>Pasos a Seguir</h2>
+            <p>Le acompañamos en cada etapa de su diagnóstico para garantizar comodidad y precisión.</p>
+          </div>
+          <div class="process-grid">
+            <div class="process-step">
+              <div class="step-number">01</div>
+              <div class="step-content">
+                <h3>Contacto y Preparación</h3>
+                <p>Agende su cita o visítenos directamente. Asegúrese de cumplir con el ayuno (8-12h) si su examen lo requiere.</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <div class="step-number">02</div>
+              <div class="step-content">
+                <h3>Toma de Muestra</h3>
+                <p>Nuestro personal experto realizará la recolección en un ambiente cómodo, seguro y con los más altos estándares de higiene.</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <div class="step-number">03</div>
+              <div class="step-content">
+                <h3>Procesamiento</h3>
+                <p>Sus muestras son analizadas con tecnología de punta bajo la supervisión directa del Bacteriólogo Carlos Simanca.</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <div class="step-number">04</div>
+              <div class="step-content">
+                <h3>Resultados</h3>
+                <p>Reciba una alerta cuando sus resultados estén listos. Consúltelos en línea en nuestro portal web con su código de orden.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="nosotros" class="about">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-image">
+              <img
+                src="lab_scientist_working_1771702304496.png"
+                alt="Científico trabajando en laboratorio"
+              />
+            </div>
+            <div class="about-text">
+              <h2>Compromiso con la Calidad</h2>
+              <p>
+                Carlos Lab Integral nació con la misión de facilitar el
+                acceso a diagnósticos de alta complejidad. Bajo la dirección del
+                Bacteriólogo Carlos Simanca, nos hemos convertido en un referente de la
+                bacteriología en la región.
+              </p>
+              <ul class="check-list">
+                <li>Resultados en línea 24/7</li>
+                <li>Toma de muestras a domicilio</li>
+                <li>Personal certificado internacionalmente</li>
+                <li>Equipamiento de última generación</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto" class="contact">
+        <div class="container">
+          <div class="contact-card">
+            <div class="contact-info">
+              <h2>Contáctenos</h2>
+              <p>
+                Estamos listos para atenderle y resolver sus dudas sobre
+                cualquier tipo de análisis.
+              </p>
+              <div class="contact-details">
+                <div class="detail-item">
+                  <span>📍</span>
+                  <div>
+                    <strong>Dirección</strong>
+                    <p>Carrera 29 #9b-39, Barrio Champagnat, Cali, Valle del Cauca</p>
+                  </div>
+                </div>
+                <div class="detail-item">
+                  <span>📞</span>
+                  <div>
+                    <strong>Teléfono</strong>
+                    <p>+57 314 552 1216</p>
+                  </div>
+                </div>
+                <div class="detail-item">
+                  <span>✉️</span>
+                  <div>
+                    <strong>Email</strong>
+                    <p>contacto@carloslabintegral.com</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="contact-form">
+              <form id="contactForm">
+                <div class="form-group">
+                  <label for="nombre">Nombre Completo</label>
+                  <input
+                    type="text"
+                    id="nombre"
+                    placeholder="Ej. Juan Pérez"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="email">Correo Electrónico</label>
+                  <input
+                    type="email"
+                    id="email"
+                    placeholder="juan@ejemplo.com"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="mensaje">Mensaje</label>
+                  <textarea
+                    id="mensaje"
+                    rows="4"
+                    placeholder="¿En qué podemos ayudarle?"
+                  ></textarea>
+                </div>
+                <button type="submit" class="btn-primary full-width">
+                  Enviar Mensaje
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="logo">
+              <span class="logo-icon">🔬</span>
+              <span class="logo-text">Carlos Lab <span>Integral</span></span>
+            </div>
+            <p>
+              Excelencia y precisión en análisis clínicos al servicio de su
+              comunidad.
+            </p>
+          </div>
+          <div class="footer-links">
+            <h4>Enlaces</h4>
+            <ul>
+              <li><a href="#inicio">Inicio</a></li>
+              <li><a href="#servicios">Servicios</a></li>
+              <li><a href="#nosotros">Nosotros</a></li>
+            </ul>
+          </div>
+          <div class="footer-social">
+            <h4>Síguenos</h4>
+            <div class="social-icons">
+              <a href="#">FB</a>
+              <a href="#">IG</a>
+              <a href="#">LI</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Carlos Lab Integral. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Agendar una Cita</h2>
+            <p>Complete los datos para pre-agendar su visita.</p>
+            <form id="bookingForm">
+                <p class="form-info">💡 <strong>Nota:</strong> La mayoría de los análisis requieren 8-12 horas de ayuno previo.</p>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Servicio</label>
+                        <select id="bookingService" required>
+                            <option value="">Seleccione...</option>
+                            <option value="bacteriologia">🧫 Bacteriología (Cultivos/Antibiogramas)</option>
+                            <option value="hematologia">🩸 Hematología (Hemograma/Plaquetas)</option>
+                            <option value="bioquimica">🧪 Bioquímica (Glucosa/Colesterol)</option>
+                            <option value="inmunologia">🧬 Inmunología (Anticuerpos/Alergias)</option>
+                            <option value="micologia">🍄 Micología (Hongos/Micosis)</option>
+                            <option value="uroanalisis">🧪 Uroanálisis (Parcial de Orina)</option>
+                            <option value="coproparasitologico">🧪 Coproparasitológico (Examen de Heces)</option>
+                            <option value="its">💉 Pruebas rápidas ITS (VIH/Sífilis)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Fecha sugerida</label>
+                        <input type="date" id="bookingDate" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Nombre</label>
+                    <input type="text" placeholder="Su nombre" required>
+                </div>
+                <button type="submit" class="btn-primary full-width">Confirmar Cita</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="resultsModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Portal de Resultados</h2>
+            <div id="resultsSearch">
+                <p>Ingrese su código de orden para consultar el estado.</p>
+                <p class="form-info">🔍 Puede encontrar su código en el recibo de pago entregado en recepción.</p>
+                <div class="search-box">
+                    <input type="text" id="orderCode" placeholder="Ej. LAB-2026-XYZ">
+                    <button id="searchBtn" class="btn-primary">Buscar</button>
+                </div>
+            </div>
+            <div id="resultsDisplay" class="hidden">
+                <div class="result-status success">
+                    <span class="status-dot"></span> Resultados Listos
+                </div>
+                <h3>Análisis de Bacteriología</h3>
+                <p><strong>Paciente:</strong> Demo User</p>
+                <p><strong>Fecha:</strong> 21 Feb 2026</p>
+                <div class="result-table">
+                    <div class="table-header">
+                        <span>Prueba</span>
+                        <span>Resultado</span>
+                    </div>
+                    <div class="table-row">
+                        <span>Cultivo de Orina</span>
+                        <span class="negative">Negativo</span>
+                    </div>
+                </div>
+                <button class="btn-outline dark" onclick="window.print()">Descargar PDF</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="serviceDetailModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="service-detail-header">
+                <span id="detailIcon" class="service-icon"></span>
+                <h2 id="detailTitle"></h2>
+            </div>
+            <div class="service-detail-body">
+                <p id="detailDescription"></p>
+                <div class="detail-footer">
+                    <p>💡 <em>Consulte con su médico para interpretar estos análisis.</em></p>
+                    <div class="modal-btns">
+                        <button class="btn-primary" onclick="closeModal()">Entendido</button>
+                        <a id="detailPageLink" href="#" class="btn-outline dark">Ver Valores de Referencia</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
